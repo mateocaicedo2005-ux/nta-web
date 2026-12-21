@@ -956,3 +956,6 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
 [data-theme="light"] .card:hover { box-shadow: 0 18px 42px rgba(49, 38, 34, .13); }
 
 [data-theme="light"] .bg::after { filter: var(--truck-filter); transform: scale(1.02); }
+
+/* Responsive background: remove the legacy grid overlay. */
+.bg::before { content: none !important; display: none !important; }
