@@ -880,7 +880,7 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
   .footer-inner { align-items: flex-start; }
 }
 
-@media (max-width: 580px) {
+@media (max-width: 700px) {
   .bg::after {
     background-position: center, right center;
     background-size: cover, auto 100%;
@@ -965,7 +965,7 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
   mask-image: radial-gradient(ellipse at 78% 50%, #000 28%, transparent 82%);
   -webkit-mask-image: radial-gradient(ellipse at 78% 50%, #000 28%, transparent 82%);
 }
-@media (max-width: 580px) {
+@media (max-width: 700px) {
   .bg::after {
     mask-image: radial-gradient(ellipse at 82% 50%, #000 20%, transparent 78%);
     -webkit-mask-image: radial-gradient(ellipse at 82% 50%, #000 20%, transparent 78%);
@@ -973,6 +973,6 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
 }
 
 /* On narrow screens, keep the background clean instead of showing a cropped truck cab. */
-@media (max-width: 580px) {
+@media (max-width: 700px) {
   .bg::after { background-image: var(--truck-overlay); }
 }
