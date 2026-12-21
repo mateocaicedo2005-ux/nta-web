@@ -975,12 +975,12 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
 /* Keep the full truck visible on narrow screens without showing a rectangular photo frame. */
 @media (max-width: 700px) {
   .bg::after {
-    background-position: center center, center center;
+    background-position: center 48%, center 48%;
     background-size: cover, 100% auto;
     background-blend-mode: normal, multiply;
-    opacity: var(--truck-opacity);
-    mask-image: radial-gradient(ellipse at 55% 50%, #000 24%, rgba(0,0,0,.94) 52%, rgba(0,0,0,.58) 76%, transparent 100%);
-    -webkit-mask-image: radial-gradient(ellipse at 55% 50%, #000 24%, rgba(0,0,0,.94) 52%, rgba(0,0,0,.58) 76%, transparent 100%);
+    opacity: .62;
+    filter: brightness(.92) contrast(1.16) saturate(1.25);
+    mask-image: linear-gradient(to bottom, transparent 8%, #000 24%, #000 76%, transparent 92%);
+    -webkit-mask-image: linear-gradient(to bottom, transparent 8%, #000 24%, #000 76%, transparent 92%);
   }
 }
-
