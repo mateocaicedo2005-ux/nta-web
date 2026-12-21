@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guía de logos NTA y RODFRONT</title>
+<style>
+  :root{--bg:#f4f4f5;--card:#fff;--ink:#1f1a17;--mute:#6b6b70;--line:#e2e2e5}
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,sans-serif}
+  main{max-width:1200px;margin:0 auto;padding:32px 16px 64px}
+  h1{margin:0 0 4px;font-size:28px} h2{margin:40px 0 4px;font-size:22px} p.lead{margin:0;color:var(--mute)}
+  .colors{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0 16px}
+  .sw{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px 6px 6px;font-size:13px}
+  .sw i{width:28px;height:28px;border-radius:6px;border:1px solid rgba(0,0,0,.1)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .pv{height:170px;display:flex;align-items:center;justify-content:center;padding:20px}
+  .pv img{max-width:100%;max-height:100%}
+  .light{background:#fff} .dark{background:#1f1a17}
+  .meta{padding:10px 14px;border-top:1px solid var(--line)}
+  .meta b{display:block;font-size:14px} .meta small{color:var(--mute)}
+  .meta a{color:#b3121f;text-decoration:none;font-size:13px;margin-right:10px}
+  .tips{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-top:24px}
+  .tips li{margin:4px 0}
+</style></head>
+<body><main>
+<h1>Logos NTA y RODFRONT</h1>
+<p class="lead">Versiones vectoriales (SVG) y PNG con fondo transparente en 3000 px (impresión) y 1000 px (web, correo, Office).</p>
+
+<h2>NTA Cía. Ltda.</h2>
+<div class="colors">
+  <span class="sw"><i style="background:#D9251C"></i>Rojo #D9251C</span>
+  <span class="sw"><i style="background:#1F1A17"></i>Negro #1F1A17</span>
+  <span class="sw"><i style="background:#AAAAAA"></i>Gris sombra #AAAAAA</span>
+</div>
+<div class="grid" id="nta"></div>
+
+<h2>RODFRONT</h2>
+<div class="colors">
+  <span class="sw"><i style="background:#E11838"></i>Rojo #E11838</span>
+  <span class="sw"><i style="background:#221E1F"></i>Negro #221E1F</span>
+</div>
+<div class="grid" id="rod"></div>
+
+<h2>Demás logos: certificaciones y permisos (firma NTA)</h2>
+<p class="lead">Carpeta <i>DEMAS LOGOS</i>. Los números son los de la firma oficial de NTA y no deben cambiarse.</p>
+<div class="colors">
+  <span class="sw"><b>BASC</b>&nbsp;ECUUIO00347</span>
+  <span class="sw"><b>Min. Ambiente</b>&nbsp;Resolución Nº 0038-DPAC-2019</span>
+  <span class="sw"><b>Min. Interior</b>&nbsp;Código Base N.º 6335</span>
+</div>
+<div class="grid" id="demas"></div>
+
+<div class="tips"><b>¿Cuál uso?</b><ul>
+  <li><b>SVG</b>: diseño, impresión, lonas, Word/PowerPoint (se escala sin perder calidad).</li>
+  <li><b>PNG 3000 px</b>: impresión o Photoshop cuando no se acepta SVG.</li>
+  <li><b>PNG 1000 px</b>: correos, firmas, web, documentos.</li>
+  <li>Sobre fondos oscuros usa “Color para fondo oscuro” o “Blanco”. Para sellos o grabados, “Negro”.</li>
+  <li>Los logos están redibujados con geometría exacta. En NTA, las curvas son elipses calculadas y la sombra es un desplazamiento exacto de la forma. En RODFRONT, el globo es un círculo perfecto, la rejilla y el mapa de las Américas usan una proyección ortográfica real (Natural Earth 1:50m), y el texto está hecho con Figtree Black y Open Sans Bold Italic, convertidos a contornos.</li>
+  <li>Los archivos de partida están en la carpeta <i>ORIGINALES</i>.</li>
+  <li><b>Demás logos:</b> BASC usa el SVG oficial de la World BASC Organization (wbasco.org), con el número de certificación añadido en Arial Bold Italic. Los logos de los ministerios y el sello SICMA se redibujaron en vector a partir de los de la firma. Sus textos usan las tipografías identificadas: Inter y Roboto Condensed Bold para los ministerios, y Poppins para SICMA.</li>
+</ul></div>
+</main>
+<script>
+const items = {
+  nta: [['nta-color','Color','light'],['nta-color-sin-sombra','Color sin sombra','light'],['nta-color-fondo-oscuro','Color para fondo oscuro','dark'],
+        ['nta-negro','Negro','light'],['nta-blanco','Blanco','dark'],['nta-escala-grises','Escala de grises','light']],
+  rod: [['rodfront-color','Color','light'],['rodfront-color-sin-eslogan','Color sin eslogan','light'],['rodfront-color-fondo-oscuro','Color para fondo oscuro','dark'],
+        ['rodfront-negro','Negro','light'],['rodfront-blanco','Blanco','dark'],['rodfront-escala-grises','Escala de grises','light'],
+        ['rodfront-isotipo-color','Isotipo (globo) color','light'],['rodfront-isotipo-negro','Isotipo negro','light'],['rodfront-isotipo-blanco','Isotipo blanco','dark']],
+  demas: [['basc-certificacion-ECUUIO00347','BASC con nº de certificación','light','DEMAS LOGOS/BASC'],['basc-certificacion-ECUUIO00347-fondo-oscuro','BASC con nº – fondo oscuro','dark','DEMAS LOGOS/BASC'],
+        ['basc-sin-numero','BASC sin número','light','DEMAS LOGOS/BASC'],['basc-sin-numero-fondo-oscuro','BASC sin número – fondo oscuro','dark','DEMAS LOGOS/BASC'],
+        ['min-ambiente-resolucion-0038-DPAC-2019','Min. Ambiente con resolución','light','DEMAS LOGOS/MINISTERIO DEL AMBIENTE'],['min-ambiente-resolucion-0038-DPAC-2019-fondo-oscuro','Min. Ambiente con resolución – fondo oscuro','dark','DEMAS LOGOS/MINISTERIO DEL AMBIENTE'],
+        ['min-ambiente-sin-numero','Min. Ambiente sin número','light','DEMAS LOGOS/MINISTERIO DEL AMBIENTE'],['min-ambiente-sin-numero-fondo-oscuro','Min. Ambiente sin número – fondo oscuro','dark','DEMAS LOGOS/MINISTERIO DEL AMBIENTE'],
+        ['min-interior-codigo-base-6335','Min. Interior con código base','light','DEMAS LOGOS/MINISTERIO DEL INTERIOR'],['min-interior-codigo-base-6335-fondo-oscuro','Min. Interior con código – fondo oscuro','dark','DEMAS LOGOS/MINISTERIO DEL INTERIOR'],
+        ['min-interior-sin-numero','Min. Interior sin número','light','DEMAS LOGOS/MINISTERIO DEL INTERIOR'],['min-interior-sin-numero-fondo-oscuro','Min. Interior sin número – fondo oscuro','dark','DEMAS LOGOS/MINISTERIO DEL INTERIOR'],
+        ['sicma-rumbo-a-la-carbono-neutralidad','SICMA – Rumbo a la Carbono Neutralidad','light','DEMAS LOGOS/CARBONO NEUTRALIDAD SICMA']]
+};
+for (const [id, list] of Object.entries(items)) {
+  const el = document.getElementById(id);
+  for (const [f, label, bg, sub] of list) {
+    const dir = sub || (id === 'nta' ? 'NTA' : 'RODFRONT');
+    el.insertAdjacentHTML('beforeend', `<div class="card"><div class="pv ${bg}"><img src="${dir}/SVG/${f}.svg" alt="${label}"></div>
+      <div class="meta"><b>${label}</b><small>${f}</small><br>
+      <a href="${dir}/SVG/${f}.svg" download>SVG</a><a href="${dir}/PNG/${f}-3000px.png" download>PNG 3000</a><a href="${dir}/PNG/${f}-1000px.png" download>PNG 1000</a></div></div>`);
+  }
+}
+</script>
+</body></html>

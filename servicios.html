@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios · NTA</title>
+  <meta name="description" content="Servicios de NTA: carga pesada, liviana y especial, transporte internacional, carga controlada, DTAI y agenciamiento aduanero.">
+  <meta name="theme-color" content="#050505" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f5f3" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/png" href="assets/logos/logo-nta-sin-fondo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <script>
+    // Aplica el tema guardado (o el del sistema) antes de dibujar la página, para evitar parpadeos
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('nta-theme'); } catch (e) {}
+      var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      document.documentElement.setAttribute('data-theme', theme);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+  <link rel="stylesheet" href="css/styles.css?v=31">
+</head>
+<body>
+  <div class="bg" aria-hidden="true"><div class="orb orb-1"></div><div class="orb orb-2"></div><div class="orb orb-3"></div></div>
+
+  <header class="header">
+    <div class="container nav glass">
+      <a href="index.html" class="logo" aria-label="Inicio N.T.A.">
+        <img class="logo-img logo-dark" src="assets/logos/logo-nta-oscuro.png" alt="N.T.A. Cía. Ltda." width="495" height="300">
+        <img class="logo-img logo-light" src="assets/logos/logo-nta-claro.png" alt="N.T.A. Cía. Ltda." width="495" height="300">
+      </a>
+      <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="cobertura.html">Cobertura</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" aria-label="Cambiar a modo claro">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <p class="tag reveal">Servicios</p>
+        <h1 class="reveal">Soluciones integrales <span class="red">en transporte pesado</span></h1>
+        <p class="reveal">Transporte terrestre para empresas que necesitan mover carga pesada, liviana y especial dentro del país y a través de las fronteras de la región andina.</p>
+      </div>
+    </section>
+
+    <!-- ===== SERVICIOS ===== -->
+    <section class="section">
+      <div class="container grid grid-2">
+        <article class="card glass reveal">
+          <span class="num">01</span>
+          <h3>Carga pesada, liviana y especial</h3>
+          <p>Traslado terrestre en caravanada, camas bajas, contenedores, furgones y furgones refrigerados.</p>
+          <ul>
+            <li>Transporte de mercadería refrigerada</li>
+            <li>Maquinaria en camas bajas y equipos especiales</li>
+            <li>Transporte de líquidos</li>
+          </ul>
+        </article>
+
+        <article class="card glass reveal">
+          <span class="num">02</span>
+          <h3>Logística internacional</h3>
+          <p>Operaciones directas, rápidas y efectivas entre Ecuador, Colombia y Perú.</p>
+          <ul>
+            <li>Logística integral en Ecuador, Colombia y Perú</li>
+            <li>DTAI en 2 o 3 países, terrestre o multimodal</li>
+            <li>Coordinación del cruce fronterizo</li>
+          </ul>
+        </article>
+
+        <article class="card glass reveal">
+          <span class="num">03</span>
+          <h3>Carga controlada y peligrosa</h3>
+          <p>Transporte con los permisos y licencias que exige cada tipo de mercadería.</p>
+          <ul>
+            <li>Sustancias químicas y peligrosas (Licencia Ambiental MAE)</li>
+            <li>Sustancias controladas (permiso del Ministerio del Interior)</li>
+          </ul>
+        </article>
+
+        <article class="card glass reveal">
+          <span class="num">04</span>
+          <h3>Asesoría y aduanas</h3>
+          <p>Acompañamiento en comercio exterior para que tu operación sea legal y ágil.</p>
+          <ul>
+            <li>Asesoramiento de comercio internacional en la Comunidad Andina</li>
+            <li>Agenciamiento aduanero</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== FLOTA ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="tag">Nuestra flota</p>
+            <h2>Equipos modernos para tu carga</h2>
+          </div>
+          <p>Flota equipada con tecnología de punta para garantizar la integridad de tu carga. Conductores capacitados y evaluados constantemente.</p>
+        </div>
+
+        <div class="grid grid-4" style="margin-bottom:18px">
+          <span class="badge reveal" style="justify-self:start">Tractocamiones</span>
+          <span class="badge reveal" style="justify-self:start">Sencillos</span>
+          <span class="badge reveal" style="justify-self:start">Turbos</span>
+          <span class="badge reveal" style="justify-self:start">Cama baja</span>
+        </div>
+
+        <div class="gallery">
+          <figure class="photo reveal"><img src="assets/fotos/flota/flota-tractocamion-2.jpg" alt="Tractocamión N.T.A. en patio" loading="lazy"><figcaption class="photo-cap">Tractocamión</figcaption></figure>
+          <figure class="photo reveal"><img src="assets/fotos/flota/flota-sencillo.jpg" alt="Sencillo N.T.A." loading="lazy"><figcaption class="photo-cap">Sencillo</figcaption></figure>
+          <figure class="photo reveal"><img src="assets/fotos/carga/carga-3.jpg" alt="Camión turbo N.T.A." loading="lazy"><figcaption class="photo-cap">Turbo</figcaption></figure>
+          <figure class="photo reveal"><img src="assets/fotos/flota/flota-cama-baja.jpg" alt="Cama baja N.T.A." loading="lazy"><figcaption class="photo-cap">Cama baja</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CÓMO TRABAJAMOS ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="tag">Proceso</p>
+            <h2>Cómo trabajamos</h2>
+          </div>
+          <p>Cuatro pasos simples para que tu carga llegue a destino.</p>
+        </div>
+        <div class="grid grid-4">
+          <div class="card glass reveal"><span class="num">PASO 01</span><h3>Cotización</h3><p>Cuéntanos qué necesitas transportar y te preparamos una cotización a tu medida.</p></div>
+          <div class="card glass reveal"><span class="num">PASO 02</span><h3>Planificación</h3><p>Junto a ti, organizamos la ruta y coordinamos el vehículo, los permisos y los tiempos.</p></div>
+          <div class="card glass reveal"><span class="num">PASO 03</span><h3>Traslado</h3><p>Tu carga va en camino: la transportamos con cuidado y te mantenemos al tanto.</p></div>
+          <div class="card glass reveal"><span class="num">PASO 04</span><h3>Entrega</h3><p>Entregamos tu carga en el destino acordado con seguridad.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="cta glass reveal">
+          <div>
+            <p class="tag">¿Listo para mover su carga con seguridad?</p>
+            <h2 style="margin-top:14px">Solicite una cotización hoy mismo.</h2>
+          </div>
+          <a href="contacto.html" class="btn btn-primary">Cotizar ahora <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> N.T.A. Cía. Ltda. &amp; Rodfront S.A. · Quito, Ecuador</p>
+      <div class="footer-links">
+        <a href="tel:+593994269944">0994269944</a>
+        <a href="mailto:comercial1@nta.com.ec">comercial1@nta.com.ec</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js?v=6"></script>
+</body>
+</html>
