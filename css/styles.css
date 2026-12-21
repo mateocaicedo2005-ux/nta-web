@@ -971,3 +971,8 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
     -webkit-mask-image: radial-gradient(ellipse at 82% 50%, #000 20%, transparent 78%);
   }
 }
+
+/* On narrow screens, keep the background clean instead of showing a cropped truck cab. */
+@media (max-width: 580px) {
+  .bg::after { background-image: var(--truck-overlay); }
+}
