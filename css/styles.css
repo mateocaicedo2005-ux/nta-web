@@ -959,3 +959,15 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
 
 /* Responsive background: remove the legacy grid overlay. */
 .bg::before { content: none !important; display: none !important; }
+
+/* Blend the truck photo into the dark background without visible rectangular edges. */
+.bg::after {
+  mask-image: radial-gradient(ellipse at 78% 50%, #000 28%, transparent 82%);
+  -webkit-mask-image: radial-gradient(ellipse at 78% 50%, #000 28%, transparent 82%);
+}
+@media (max-width: 580px) {
+  .bg::after {
+    mask-image: radial-gradient(ellipse at 82% 50%, #000 20%, transparent 78%);
+    -webkit-mask-image: radial-gradient(ellipse at 82% 50%, #000 20%, transparent 78%);
+  }
+}
