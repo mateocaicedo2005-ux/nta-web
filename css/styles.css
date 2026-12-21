@@ -972,7 +972,15 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
   }
 }
 
-/* On narrow screens, keep the background clean instead of showing a cropped truck cab. */
+/* Keep the full truck visible on narrow screens without showing a rectangular photo frame. */
 @media (max-width: 700px) {
-  .bg::after { background-image: var(--truck-overlay); }
+  .bg::after {
+    background-position: center center, center center;
+    background-size: cover, 100% auto;
+    background-blend-mode: normal, multiply;
+    opacity: var(--truck-opacity);
+    mask-image: radial-gradient(ellipse at 55% 50%, #000 30%, transparent 92%);
+    -webkit-mask-image: radial-gradient(ellipse at 55% 50%, #000 30%, transparent 92%);
+  }
 }
+
