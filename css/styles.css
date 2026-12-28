@@ -922,11 +922,12 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
 
 @media (max-width: 700px) {
   .bg::after {
-    background-position: center bottom;
-    background-size: cover;
-    opacity: 0.15;
+    background-position: 25% center;
+    background-size: contain;
+    opacity: 0.2;
   }
   [data-theme="light"] .bg::after {
+    opacity: 0.15;
   }
   .hero-brand-row {
     flex-direction: column;
@@ -999,12 +1000,3 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
 
 /* Responsive background: remove the legacy grid overlay. */
 .bg::before { content: none !important; display: none !important; }
-
-/* Keep the full truck visible on narrow screens without showing a rectangular photo frame. */
-@media (max-width: 700px) {
-  .bg::after {
-    background-position: 25% center;
-    background-size: contain;
-    opacity: 0.4;
-  }
-}
