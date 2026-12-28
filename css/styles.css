@@ -207,7 +207,7 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
   transform: skewX(-20deg);
   box-shadow: 0 0 14px var(--red);
 }
-.menu { display: flex; gap: 4px; justify-content: space-between; flex: 1; }
+.menu { display: flex; gap: 12px; justify-content: center; flex: 1; }
 .menu a {
   color: var(--muted);
   text-decoration: none;
