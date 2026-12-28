@@ -101,7 +101,7 @@ body {
   background-image: url("../assets/fotos/portada/fondo-camion.png");
   background-repeat: no-repeat;
   background-position: 30% bottom;
-  background-size: cover;
+  background-size: 105%;
   opacity: 0.25;
   filter: grayscale(0.25) contrast(1.1) brightness(1.05);
   mix-blend-mode: multiply;
@@ -109,7 +109,7 @@ body {
 @media (min-aspect-ratio: 19/10) {
   .bg::after {
     background-position: 30% bottom;
-    background-size: cover;
+    background-size: 105%;
   }
   [data-theme="light"] .bg::after {
   }
@@ -838,7 +838,7 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
 @media (max-width: 1024px) {
   .bg::after {
     background-position: 25% center;
-    background-size: contain;
+    background-size: 95%;
     opacity: 0.3;
   }
   [data-theme="light"] .bg::after {
@@ -848,7 +848,7 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
 @media (max-width: 900px) {
   .bg::after {
     background-position: 25% center;
-    background-size: contain;
+    background-size: 90%;
     opacity: 0.35;
   }
   [data-theme="light"] .bg::after {
@@ -923,7 +923,7 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
 @media (max-width: 700px) {
   .bg::after {
     background-position: 25% center;
-    background-size: contain;
+    background-size: 90%;
     opacity: 0.2;
   }
   [data-theme="light"] .bg::after {
