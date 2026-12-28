@@ -207,7 +207,7 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
   transform: skewX(-20deg);
   box-shadow: 0 0 14px var(--red);
 }
-.menu { display: flex; gap: 4px; }
+.menu { display: flex; gap: 4px; justify-content: space-between; flex: 1; }
 .menu a {
   color: var(--muted);
   text-decoration: none;
@@ -805,16 +805,17 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
   .header {
     top: 0;
   }
-  .header .nav {
-    width: 100%;
-    max-width: none;
-    min-height: 64px;
-    border-radius: 0;
-    border-width: 0 0 1px;
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
-    padding: 8px 16px;
-  }
+   .header .nav {
+     width: 100%;
+     max-width: none;
+     min-height: 64px;
+     border-radius: 0;
+     border-width: 0 0 1px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     padding: 8px 16px;
+   }
   .header .logo {
     justify-self: start;
   }
