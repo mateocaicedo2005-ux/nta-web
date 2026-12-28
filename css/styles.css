@@ -13,7 +13,7 @@
   --bg: #050505;
   --fg: #ffffff;
   --text: rgba(255, 255, 255, 0.92);
-  --muted: rgba(255, 255, 255, 0.62);
+  --muted: rgba(255, 255, 255, 0.8);
   --line: rgba(255, 255, 255, 0.10);
   --glass: rgba(255, 255, 255, 0.045);
   --glass-strong: rgba(255, 255, 255, 0.08);
@@ -45,7 +45,7 @@
   --bg: #ebe8e4;
   --fg: #0b0b0b;
   --text: rgba(28, 25, 24, 0.9);
-  --muted: rgba(58, 52, 50, 0.68);
+  --muted: rgba(40, 36, 34, 0.85);
   --line: rgba(62, 48, 46, 0.14);
   --glass: rgba(255, 255, 255, 0.46);
   --glass-strong: rgba(250, 247, 245, 0.78);
@@ -339,6 +339,7 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
 .hero p.lead {
   max-width: 560px;
   font-size: 1.12rem;
+  font-weight: 600;
   color: var(--muted);
   margin-bottom: 36px;
 }
@@ -356,7 +357,7 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
   font-size: 2rem;
   color: var(--fg);
 }
-.stat span { font-size: 0.85rem; color: var(--muted); }
+.stat span { font-size: 0.85rem; font-weight: 600; color: var(--muted); }
 
 .certifications {
   display: flex;
