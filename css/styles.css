@@ -314,8 +314,8 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
   height: 0.18em;
   background: var(--red);
   margin: 0 0.06em;
-  vertical-align: top;
-  transform: translateY(0.4em);
+  vertical-align: baseline;
+  transform: translateY(-0.4em);
 }
 .hero-company {
   max-width: none;
