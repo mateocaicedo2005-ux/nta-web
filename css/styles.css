@@ -308,6 +308,15 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
   letter-spacing: 0.02em;
   margin: 30px 0 18px;
 }
+.hero-dot {
+  display: inline-block;
+  width: 0.18em;
+  height: 0.18em;
+  background: var(--red);
+  margin: 0 0.06em;
+  vertical-align: middle;
+  transform: translateY(-0.1em);
+}
 .hero-company {
   max-width: none;
   color: var(--fg);
