@@ -112,6 +112,7 @@ if (form) {
 
   form.addEventListener('submit', e => {
     e.preventDefault();
+    if (!form.reportValidity()) return;
     // encodeURIComponent se aplica una sola vez, al mensaje completo
     window.open(`https://wa.me/593994269944?text=${encodeURIComponent(buildQuoteMessage())}`, '_blank', 'noopener');
   });
