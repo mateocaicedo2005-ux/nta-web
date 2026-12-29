@@ -310,8 +310,8 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
 }
 .hero-dot {
   display: inline-block;
-  width: 0.18em;
-  height: 0.18em;
+  width: 0.14em;
+  height: 0.14em;
   background: var(--red);
   margin: 0 0.08em 0 -0.02em;
   vertical-align: baseline;
