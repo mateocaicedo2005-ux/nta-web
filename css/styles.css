@@ -315,7 +315,7 @@ h1, h2, h3 { font-family: var(--display); color: var(--fg); line-height: 1.1; le
   background: var(--red);
   margin: 0 0.08em 0 -0.02em;
   vertical-align: baseline;
-  transform: translateY(0.1em);
+  transform: translateY(-0.05em);
 }
 .hero-company {
   max-width: none;
